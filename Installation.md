@@ -3,7 +3,7 @@
 SpeedSolfaPDF utilise le moteur de rendu [tFPDF](http://www.fpdf.org/en/script/script92.php). Pour l'utiliser, il faut installer tFPDF dans un dossier qui s'appelle tfpdf.
 Une fois tFPDF installé, les étapes à faire sont : 
 
-* Modifier le fichier tfpdf/tfpdf.php en ajoutant la méthode SetCMargin(). Voir la différence entre tfpdf/tfpdf.php et tfpdf/tfpdf-original.php pour voir les modifications nécessaires.
+* Modifier le fichier `tfpdf/tfpdf.php` en ajoutant la méthode `SetCMargin()`. Voir la différence entre `tfpdf/tfpdf.php` et `tfpdf/tfpdf-original.php` pour voir les modifications nécessaires.
 * copier les fichiers de police de caractères dans le dossier font/unifont. Il s'agit de YanoneKaffeesatz-Light.ttf et FiraDot-Regular.ttf
 * copier le dossier solfa dans le même niveau que le dosser tfpdf
 
