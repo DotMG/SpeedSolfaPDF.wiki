@@ -25,7 +25,7 @@ Avec ce template, la saisie des notes Solo, Alto, Tenor, Bass se fera sans tenir
 Pour la première ligne (Solo), il suffira de saisir : dddmrrrfmmrrd
 Pour la deuxième ligne (Alto), il suffira de saisir : ddddt,t,t,rdddt,d
 
-Le template se identifié par une ligne qui commence par T0 suivi du caractère deux-points.
+Le template est identifié par une ligne qui commence par T0 suivi du caractère deux-points.
 Les notes seront identifiées par des lignes qui commencent par la lettre N, suivi d'un chiffre (1 pour la première voix, 2 pour la deuxième voix, etc...) et d'un deux-points.
 
 Ainsi, notre fichier txt sera :
@@ -35,3 +35,13 @@ Ainsi, notre fichier txt sera :
     N2:ddddt,t,t,rddt,t,d
     N3:mmmsssssssffm
     N4:dddds,s,s,t,dds,s,d
+
+Il existe 5 types de ligne (actuellement) pour ce format.
+
+M0: Metadata / ligne contenant les métadonnées (Titre de la chanson, auteur, compositeur, tonalité, mesure, ...)
+S0: Separator / Indique quels caractère du template permettent de grouper les notes.
+T0: Template / Le modèle des notes
+Nx: Notes (x varie de 1 à n)
+Lx: Lyrics / Les parôles de la chanson (x varie de 0 à n)
+
+Maintenant, voyons en détail chacun de ces types de lignes. Commençons par les Metadata.
