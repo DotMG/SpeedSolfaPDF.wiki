@@ -20,4 +20,4 @@ Un exemple d'une ligne des métadonnées sera :
 
 `M0:a:O. Eilersten|h:C.M. Bellman|t:Tia zaza, tia zaza|c:G|m:4/4|r:P.M.`
 
-Regardons maintenant le format de la ligne indiquant les séparateurs.
+Regardons maintenant le format de la ligne indiquant les [séparateurs](https://github.com/DotMG/SpeedSolfaPDF/wiki/Separator-(Format)).
