@@ -1,0 +1,31 @@
+* Le format du template
+
+La ligne de template commence par la lettre T suivie du chiffre zéro et du caractère "deux-points". Le template est formé de quatre types de contenu : la note, le blanc, les ponctuations, et les marqueurs.
+
+## La note
+
+Dans une partition musicale, généralement, au même moment et pour la même durée, une à quatre notes sont jouées simultanément par quatre voix. La musique suit le même rythme pour chacune de ces quatre voix, mais chaque note peut être différente. Même s'il y a presque toujours une partie de la musique où une voix joue sa note plus longtemps qu'une autre, ou qu'une voix ne joue pas du tout (silence), on observe dans la plupart des cas le même rythme. Pour cette raison, dans ce format de fichier SolFa, on peut utiliser un template. Dans notre template, si une note est jouée par au moins l'une des voix disponibles, cette note sera représentée par l'un des caractères DRMFSLT. Ce caractère sera remplacé par une autre note ou par un blanc pour chacune des voix.
+
+Au niveau de la ligne template, l'utilisation de l'un des sept caractères DRMFSLT n'a aucune signification particulière. On peut mettre partout la lettre D là où il y a une note à afficher mais cela ne changera rien au résultat.
+
+## Le blanc
+
+Pour un SolFa, le silence est représenté par un tiret. Au niveau de notre template, si pour un bloc donné, toutes les voix disponibles seront au silence, on pourra mettre un tiret dans la ligne template. Et cela évitera de saisir le tiret quand on fera la saisie des lignes notes. Autrement dit, un tiret au niveau du template sera tout simplement remplacé par un tiret partout au niveau des notes quand le template sera converti en solfa. Par contre, si au moins une des voix joue une note particulière pour un moment donné, il faut spécifier l'un des 7 caractères DRMFSLT au niveau du template. Pour les voix qui observeront un silence pendant cette note, la note de substitution du template sera tout simplement un tiret.
+
+## La ponctuation
+
+Les ponctuations subdivisent le temps dans un solfa. Les signes de ponctuation sont : double barre, barre verticale longue, barre verticale courte ou point d'exclamation, deux points, point, virgule. Dans le format du fichier source de SpeedSolfaPDF, toutes les ponctuations sont à écrire dans la ligne template, même si cette ponctuation ne concerne qu'une voix particulière. Les lignes de type note ne contiennent que les notes.
+
+Les ponctuations "deux-points", "point", "virgule", "barre verticale longue" sont à écrire telles quelles dans le template. Les double-barres seront représentées par un "slash", et la barre verticale courte par le caractère "point d'exclamation". Par ailleurs, une phrase musicale pourra être placée entre accolades.
+
+## Les marqueurs
+
+Alors, comment représenter un point d'orgue? Ou les instructions comme D.S., $1, ...? On utilisera des marqueurs pour ces cas. La liste des marqueurs sont les suivantes :
+
+    $Q - point d'orgue
+    $< - début du signe <
+    $> - début du signe >
+    $= - fin du signe > ou <
+
+Voyons maintenant ce qu'il en est de la représentation des [notes](https://github.com/DotMG/SpeedSolfaPDF/wiki/Note-(Format)).
+
