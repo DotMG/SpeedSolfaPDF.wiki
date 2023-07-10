@@ -18,7 +18,7 @@ Les ponctuations subdivisent le temps dans un solfa. Les signes de ponctuation s
 
 Les ponctuations "deux-points", "point", "virgule", "barre verticale longue" sont à écrire telles quelles dans le template. Les double-barres seront représentées par un "slash", et la barre verticale courte par le caractère "point d'exclamation". Par ailleurs, une phrase musicale pourra être placée entre accolades.
 
-## Les marqueurs
+## Les marqueurs
 
 Alors, comment représenter un point d'orgue? Ou les instructions comme D.S., $1, ...? On utilisera des marqueurs pour ces cas. La liste des marqueurs sont les suivantes :
 
