@@ -1,0 +1,8 @@
+# La ligne de type note
+
+Les lignes de type note commencent par la lettre N, suivie d'un chiffre et du caractère deux-points. Le chiffre represente le numéro de voix, la première voix ou Solo pour le chiffre 1, la deuxième voix ou Alto pour le chiffre 2, la troisième voix ou Tenor pour le chiffre 3 et la quatrième voix ou Bass pour le chiffre 4. Il est également possible d'utiliser d'autres chiffres si la partition l'exige.
+
+Les lignes de type note affichent les notes qui vont se substituer aux caractères DRMFSLT dans le template. L'espace n'est pas significatif. On peut ajouter un ou plusieurs virgules, un ou plusieurs apostrophes après la note pour les octaves inférieurs ou supérieurs. Les notes sont à écrire en minuscules. Les notes di, ri, fi, si, te ou ta sont à écrire avec une seule lettre en majuscule : DRFST.
+
+Les intervalles de notes qui seront soulignés dans le rendu PDF sont à écrire entre parenthèses. Mais si toutes les notes doivent être soulignées, on peut déplacer les parenthèses dans le template.
+
