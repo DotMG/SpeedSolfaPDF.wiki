@@ -1,4 +1,4 @@
-* Le format du template
+# Le format du template
 
 La ligne de template commence par la lettre T suivie du chiffre zéro et du caractère "deux-points". Le template est formé de quatre types de contenu : la note, le blanc, les ponctuations, et les marqueurs.
 
