@@ -44,4 +44,4 @@ Il existe 5 types de ligne (actuellement) pour ce format.
 * Nx: Notes (x varie de 1 à n)
 * Lx: Lyrics / Les parôles de la chanson (x varie de 0 à n)
 
-Maintenant, voyons en détail chacun de ces types de lignes. Commençons par les Metadata.
+Maintenant, voyons en détail chacun de ces types de lignes. Commençons par les [Metadata](https://github.com/DotMG/SpeedSolfaPDF/wiki/Metadata-(Format)).
