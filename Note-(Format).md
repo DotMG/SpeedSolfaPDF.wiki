@@ -6,3 +6,4 @@ Les lignes de type note affichent les notes qui vont se substituer aux caractèr
 
 Les intervalles de notes qui seront soulignés dans le rendu PDF sont à écrire entre parenthèses. Mais si toutes les notes doivent être soulignées, on peut déplacer les parenthèses dans le template.
 
+Voyons maintenant les lignes de type [lyrics](https://github.com/DotMG/SpeedSolfaPDF/wiki/Lyrics-(Format)) qui contiennent les textes de la chanson.
