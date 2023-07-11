@@ -21,8 +21,8 @@ Dans ce template, chacune des lettre DRMFSLT sera remplacé par une autre note.
 Les ponctuations qui sont deux-points, point d'exclamation, barre verticale et le tiret seront répétées pour chaque note.
 Le point d'exclamation sera remplacé par une barre verticale, le slash par une double barre
 
-Avec ce template, la saisie des notes Solo, Alto, Tenor, Bass se fera sans tenir compte des espacements.
-Pour la première ligne (Solo), il suffira de saisir : dddmrrrfmmrrd
+Avec ce template, la saisie des notes Soprano, Alto, Tenor, Bass se fera sans tenir compte des espacements.
+Pour la première ligne (Soprano), il suffira de saisir : dddmrrrfmmrrd
 Pour la deuxième ligne (Alto), il suffira de saisir : ddddt,t,t,rdddt,d
 
 Le template est identifié par une ligne qui commence par T0 suivi du caractère deux-points.
