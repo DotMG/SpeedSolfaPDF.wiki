@@ -26,6 +26,9 @@ Alors, comment représenter un point d'orgue? Ou les instructions comme D.S., $1
     $< - début du signe <
     $> - début du signe >
     $= - fin du signe > ou <
+    ${D.C.} - les marqueurs libres comme Da Capo.
+
+Pour rajouter des instructions arbitraires, il faut mettre ces instructions dans le template entre accolades, et précéder l'accolade ouvrante avec le signe DOLLAR. A titre d'exemple, pour rajouter le signe $ dans le solfa, il faut écrire `${$}` dans le template.
 
 Voyons maintenant ce qu'il en est de la représentation des [notes](https://github.com/DotMG/SpeedSolfaPDF/wiki/Note-(Format)).
 
