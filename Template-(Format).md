@@ -30,5 +30,9 @@ Alors, comment représenter un point d'orgue? Ou les instructions comme D.S., $1
 
 Pour rajouter des instructions arbitraires, il faut mettre ces instructions dans le template entre accolades, et précéder l'accolade ouvrante avec le signe DOLLAR. A titre d'exemple, pour rajouter le signe $ dans le solfa, il faut écrire `${$}` dans le template.
 
+## Le souligné
+
+Si le même syllabe est à jouer sur plusieurs notes de suite, le SolFa représente cela en soulignant les notes (et/ou blancs) consécutifs. Pour le format de SpeedSolfaPDF, les notes qui seront soulignées seront à mettre entre parenthèses. Les parenthèses peuvent être placées sur la ligne Template, et dans ce cas, le soulignement concerne toutes les voix; ou alors on peut le mettre individuellement dans les lignes de type Notes concernées.
+
 Voyons maintenant ce qu'il en est de la représentation des [notes](https://github.com/DotMG/SpeedSolfaPDF/wiki/Note-(Format)).
 
