@@ -10,11 +10,14 @@ Les codes des métadonnées sont :
 * a: auteur (qui a écrit les paroles)
 * c: tonalité (A, Ab, B, Bb, ...)
 * h: compositeur (qui a créé la musique)
+* i: interligne (espace verticale entre deux lignes de blocs)
 * l: taille de la police des caractères représentant les paroles, facultatif
 * m: mesure, exemple : 4/4
 * n: taille de la police des caractères représentant les notes, facultatif
 * r: rapidité du rythme
 * t: titre de la chanson
+
+L'interligne est un nombre qui indique combien de lignes sont prévues pour placer les marqueurs. Dans le cas de l'exemple samples/solfa-13.txt, il y a une instruction D.C. et un point d'orgue à placer sur le même bloc. Au niveau du rendu PDF, les signes D.C. et le point d'orgue seront placés l'un au dessus de l'autre, ce qui fait qu'il faut plus d'espaces pour placer les marqueurs. Dans un tel cas, afin d'éviter une superposition de ces marqueurs avec les paroles du dessus, on peut mettre i:2 dans les metadata pour augmenter cet espace.
 
 Un exemple d'une ligne des métadonnées sera : 
 
