@@ -6,4 +6,6 @@ Les lignes de type note affichent les notes qui vont se substituer aux caractèr
 
 Les intervalles de notes qui seront soulignés dans le rendu PDF sont à écrire entre parenthèses. Mais si toutes les notes doivent être soulignées, on peut déplacer les parenthèses dans le template.
 
+Si la même note ou le même signe se répète, on peut éviter de taper le même signe en suffixant ce signe du nombre d'itérations. Par exemple, sur la chanson samples/solfa-36.txt, il y a un blanc qui se répète 16 fois, au lieu d'écrire `----------------`, on peut simplifier par `-16`. 
+
 Voyons maintenant les lignes de type [lyrics](https://github.com/DotMG/SpeedSolfaPDF/wiki/Lyrics-(Format)) qui contiennent les textes de la chanson.
