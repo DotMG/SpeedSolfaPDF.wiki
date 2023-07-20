@@ -16,6 +16,34 @@ Pour un SolFa, le silence est représenté par un tiret. Au niveau de notre temp
 
 Les ponctuations subdivisent le temps dans un solfa. Les signes de ponctuation sont : double barre, barre verticale longue, barre verticale courte ou point d'exclamation, deux points, point, virgule. Dans le format du fichier source de SpeedSolfaPDF, toutes les ponctuations sont à écrire dans la ligne template, même si cette ponctuation ne concerne qu'une voix particulière. Les lignes de type note ne contiennent que les notes.
 
+Parfois, les notes ne sont pas jouées en même temps pour toutes les voix. Le cas le plus fréquent c'est les demi-notes, c'est-à-dire un temps subdivisé en deux parties, mais le soprano joue la seconde partie, tandis que les autres voix jouent leur note depuis la première partie.
+En Solfa, la représentation est la suivante : 
+
+    |  -.d   :  (S)
+    |   m    :  (A)
+    |   s    :  (T)
+    |   d    :  (B)
+
+En fait, les notes m, s et d des voix Alto, Tenor et Bass sont équivalentes à la représentation suivante :
+
+    |  -.d   :  (S)
+    |  m.-   :  (A)
+    |  s.-   :  (T)
+    |  d.-   :  (B)
+
+Cette seconde représentation montre que le temps est subdivisé en deux, et que, si la voix Soprano n'attaque sa note que lors de la deuxième moitié de la subdivision du temps, les autres voix attaquent la note depuis la première partie.
+
+Ainsi, dans la ligne template, il faut prévoir deux demi-notes séparées par un point, autrement dit :
+
+    |  M.D   :
+
+Et pour les notes on fera (Pour comprendre les parenthèses, voir la paragraphe "Le souligné" ci-dessous) :
+
+    -d
+    (m-)
+    (s-)
+    (d-)
+
 Les ponctuations "deux-points", "point", "virgule", "barre verticale longue" sont à écrire telles quelles dans le template. Les double-barres seront représentées par un "slash", et la barre verticale courte par le caractère "point d'exclamation". Par ailleurs, une phrase musicale pourra être placée entre accolades.
 
 ## Les marqueurs
