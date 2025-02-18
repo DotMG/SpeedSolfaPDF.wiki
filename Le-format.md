@@ -36,12 +36,13 @@ Ainsi, notre fichier txt sera :
     N3:mmmsssssssffm
     N4:dddds,s,s,t,dds,s,d
 
-Il existe 5 types de ligne (actuellement) pour ce format.
+Il existe 6 types de ligne (actuellement) pour ce format.
 
 * M0: Metadata / ligne contenant les métadonnées (Titre de la chanson, auteur, compositeur, tonalité, mesure, ...)
 * S0: Separator / Indique quels caractère du template permettent de grouper les notes.
 * T0: Template / Le modèle des notes
 * Nx: Notes (x varie de 1 à n)
 * Lx: Lyrics / Les parôles de la chanson (x varie de 0 à n)
+* Yx: SmartLyrics / Les parôles de la chanson (x varie de 0 à n). Même utilité que Lx mais avec une interprétation un peu plus intelligente.
 
 Maintenant, voyons en détail chacun de ces types de lignes. Commençons par les [Metadata](https://github.com/DotMG/SpeedSolfaPDF/wiki/Metadata-(Format)).
